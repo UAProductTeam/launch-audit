@@ -4,7 +4,8 @@
   "description": "Audit your product before launch — for engineers who build but don't market",
   "type": "module",
   "bin": {
-    "launch-audit": "./bin/index.js"
+    "launch-audit": "./bin/index.js",
+    "prelaunch": "./bin/index.js"
   },
   "scripts": {
     "start": "node bin/index.js"
